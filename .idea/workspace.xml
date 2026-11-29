@@ -4,10 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="bbd91afa-fd40-48d3-ab6b-e8c5b6ee0bb8" name="Changes" comment="ДЗ 2.2">
-      <change afterPath="$PROJECT_DIR$/src/main/java/lesson_3/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/lesson_3/Park.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/lesson_3/Product.java" afterDir="false" />
+    <list default="true" id="bbd91afa-fd40-48d3-ab6b-e8c5b6ee0bb8" name="Changes" comment="ДЗ 2.3">
+      <change afterPath="$PROJECT_DIR$/src/main/java/lesson_4_task_1/Animals.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lesson_4_task_1/Cat.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lesson_4_task_1/Dog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lesson_4_task_1/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lesson_4_task_2/Circle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lesson_4_task_2/Figure.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lesson_4_task_2/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lesson_4_task_2/Rectangle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/lesson_4_task_2/Triangle.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -25,7 +31,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="lesson_2" />
+        <entry key="$PROJECT_DIR$" value="lesson_3" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -42,6 +48,9 @@
     "accountId": "4f501967-1951-4f30-afcc-d5b66f1df3b8"
   }
 }]]></component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="ProjectErrors" />
+  </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 6
 }]]></component>
@@ -54,15 +63,18 @@
   "keyToString": {
     "Application.App.executor": "Run",
     "Application.Main.executor": "Run",
+    "Application.lesson_4.Main.executor": "Run",
+    "Application.lesson_4_task_1.Main.executor": "Run",
+    "Application.lesson_4_task_2.Main.executor": "Run",
     "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "lesson__3",
+    "git-widget-placeholder": "lesson__4",
     "kotlin-language-version-configured": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.Main">
+  <component name="RunManager" selected="Application.lesson_4_task_2.Main">
     <configuration name="App" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="org.example.App" />
       <module name="aston" />
@@ -89,8 +101,36 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="lesson_4_task_1.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="lesson_4_task_1.Main" />
+      <module name="aston" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="lesson_4_task_1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="lesson_4_task_2.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="lesson_4_task_2.Main" />
+      <module name="aston" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="lesson_4_task_2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.lesson_4_task_2.Main" />
+        <item itemvalue="Application.lesson_4_task_1.Main" />
         <item itemvalue="Application.Main" />
         <item itemvalue="Application.App" />
       </list>
@@ -112,7 +152,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795110694825</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="ДЗ 2.3">
+      <option name="closed" value="true" />
+      <created>1795722790163</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1795722790163</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -121,6 +169,11 @@
         <entry key="Branch">
           <value>
             <list>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="lesson_4" />
+                </option>
+              </RecentGroup>
               <RecentGroup>
                 <option name="FILTER_VALUES">
                   <option value="lesson_3" />
@@ -146,7 +199,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="lesson_3" />
+                        <option value="lesson_4" />
                       </list>
                     </value>
                   </entry>
@@ -160,6 +213,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="ДЗ 2.2" />
-    <option name="LAST_COMMIT_MESSAGE" value="ДЗ 2.2" />
+    <MESSAGE value="ДЗ 2.3" />
+    <option name="LAST_COMMIT_MESSAGE" value="ДЗ 2.3" />
   </component>
 </project>
